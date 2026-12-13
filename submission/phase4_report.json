@@ -1,0 +1,27 @@
+{
+  "phase": "4",
+  "chat_url": "https://chat-o5g7es5woq-uc.a.run.app",
+  "ui_url": "https://storage.googleapis.com/project-a7420bce-0b10-468f-a8c-eurecomgpt/index.html",
+  "before": {
+    "session_id": "grade-8395a9",
+    "chat_replies": 3,
+    "instance": "da50caae",
+    "store": "memory",
+    "history_status": 200,
+    "message_count": 6
+  },
+  "sample": {
+    "question": "love and death",
+    "reply": " habour! what set he done you?\n\nBRUTUS:\nNot must to the him in the worn; whench ",
+    "retrieved": [
+      45,
+      26,
+      33
+    ]
+  },
+  "after": {
+    "instance": "a0916d3f",
+    "history_status": 404,
+    "message_count": 0
+  }
+}
